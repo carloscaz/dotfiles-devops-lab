@@ -1,10 +1,10 @@
 [user]
-    name = Carlos Caz
-    email = carloscazpretus@gmail.com
-    signingkey = <TU_KEY_ID>
+	name = Carlos Caz
+	email = carloscazpretus@gmail.com
+	signingkey = 874727FD64EB484A
 
 [commit]
-    gpgsign = true
+	gpgsign = true
 
 [init]
     defaultBranch = main
