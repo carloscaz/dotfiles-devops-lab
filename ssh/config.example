@@ -1,0 +1,6 @@
+# Copia este archivo a ~/.ssh/config y adapta tus hosts
+Host github.com
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_ed25519
+    IdentitiesOnly yes

@@ -1,0 +1,21 @@
+[user]
+    name = Carlos Caz
+    email = carloscazpretus@gmail.com
+    signingkey = <TU_KEY_ID>
+
+[commit]
+    gpgsign = true
+
+[init]
+    defaultBranch = main
+
+[core]
+    editor = vim
+    autocrlf = input
+
+[pull]
+    rebase = true
+
+[alias]
+    st = status -sb
+    lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
